@@ -1,0 +1,39 @@
+name: Atualizar Ofertas Shopee Pet
+
+on:
+  schedule:
+    - cron: "0 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar-ofertas:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Buscar ofertas na API da Shopee
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_APP_SECRET: ${{ secrets.SHOPEE_APP_SECRET }}
+        run: python scripts/buscar_shopee.py
+
+      - name: Publicar alterações no ofertas_pet.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ofertas_pet.json
+          if git diff --staged --quiet; then
+            echo "Sem alterações no ofertas_pet.json."
+          else
+            git commit -m "chore: atualiza ofertas_pet.json da Shopee"
+            git push
+          fi
