@@ -120,18 +120,6 @@
     "precoAnterior": null
   },
   {
-    "id": "shopee_22693528248",
-    "tipo": "Shopee · Pet",
-    "termo": "comedouro automatico pet",
-    "titulo": "Comedouro e Bebedouro Automático para Pets Ideal para Cães e Gatos AlimentaçãoHidratação I",
-    "descricao": "Oferta selecionada na Shopee para comedouro automatico pet.",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2gqsknnx45id7",
-    "link": "https://s.shopee.com.br/8poBjvB2hw",
-    "cta": "Ver na Shopee",
-    "preco": 27.99,
-    "precoAnterior": null
-  },
-  {
     "id": "shopee_19497667966",
     "tipo": "Shopee · Pet",
     "termo": "comedouro automatico pet",
@@ -141,6 +129,18 @@
     "link": "https://s.shopee.com.br/8fUlXcBg2v",
     "cta": "Ver na Shopee",
     "preco": 19.9,
+    "precoAnterior": null
+  },
+  {
+    "id": "shopee_22693528248",
+    "tipo": "Shopee · Pet",
+    "termo": "comedouro automatico pet",
+    "titulo": "Comedouro e Bebedouro Automático para Pets Ideal para Cães e Gatos AlimentaçãoHidratação I",
+    "descricao": "Oferta selecionada na Shopee para comedouro automatico pet.",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2gqsknnx45id7",
+    "link": "https://s.shopee.com.br/8poBjvB2hw",
+    "cta": "Ver na Shopee",
+    "preco": 27.99,
     "precoAnterior": null
   },
   {
