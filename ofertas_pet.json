@@ -48,18 +48,6 @@
     "precoAnterior": null
   },
   {
-    "id": "shopee_19497667966",
-    "tipo": "Shopee · Pet",
-    "termo": "comedouro automatico pet",
-    "titulo": "Kit Bebedouro e Comedouro Automático para Cães e Gatos - Anti-formiga, Mantém Água e Ração",
-    "descricao": "Oferta selecionada na Shopee para comedouro automatico pet.",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2gqskno9r9icd",
-    "link": "https://s.shopee.com.br/8fUlXcBg2v",
-    "cta": "Ver na Shopee",
-    "preco": 19.9,
-    "precoAnterior": null
-  },
-  {
     "id": "shopee_22693528248",
     "tipo": "Shopee · Pet",
     "termo": "comedouro automatico pet",
@@ -69,6 +57,18 @@
     "link": "https://s.shopee.com.br/8poBjvB2hw",
     "cta": "Ver na Shopee",
     "preco": 27.99,
+    "precoAnterior": null
+  },
+  {
+    "id": "shopee_19497667966",
+    "tipo": "Shopee · Pet",
+    "termo": "comedouro automatico pet",
+    "titulo": "Kit Bebedouro e Comedouro Automático para Cães e Gatos - Anti-formiga, Mantém Água e Ração",
+    "descricao": "Oferta selecionada na Shopee para comedouro automatico pet.",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2gqskno9r9icd",
+    "link": "https://s.shopee.com.br/8fUlXcBg2v",
+    "cta": "Ver na Shopee",
+    "preco": 19.9,
     "precoAnterior": null
   },
   {
@@ -152,7 +152,7 @@
     "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mswwlq0ol4w747",
     "link": "https://s.shopee.com.br/7pveY5jiUQ",
     "cta": "Ver na Shopee",
-    "preco": 175.9,
+    "preco": 321.9,
     "precoAnterior": null
   },
   {
