@@ -56,7 +56,7 @@
     "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2aap2yqx1au24",
     "link": "https://s.shopee.com.br/4qI9O6mo1G",
     "cta": "Ver na Shopee",
-    "preco": 22.7,
+    "preco": 34.93,
     "precoAnterior": null
   },
   {
@@ -104,7 +104,7 @@
     "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh6m8s5x38qod4",
     "link": "https://s.shopee.com.br/8Ks1YXiDD3",
     "cta": "Ver na Shopee",
-    "preco": 89.9,
+    "preco": 59.99,
     "precoAnterior": null
   },
   {
@@ -116,7 +116,7 @@
     "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mlmh1946xix0e7",
     "link": "https://s.shopee.com.br/8AYbMEiqY2",
     "cta": "Ver na Shopee",
-    "preco": 499.91,
+    "preco": 369.99,
     "precoAnterior": null
   },
   {
@@ -141,78 +141,6 @@
     "link": "https://s.shopee.com.br/7pvkxck7E0",
     "cta": "Ver na Shopee",
     "preco": 19.9,
-    "precoAnterior": null
-  },
-  {
-    "id": "shopee_58254380070",
-    "tipo": "Shopee · Pet",
-    "termo": "cama cachorro gato",
-    "titulo": "Cama Para Pet Em MDF Tipo Sofá Multiuso Para Gato Cachorro PERSONALIZADO",
-    "descricao": "Oferta selecionada na Shopee para cama cachorro gato.",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk44ucydds00df",
-    "link": "https://s.shopee.com.br/5frGNe5YzY",
-    "cta": "Ver na Shopee",
-    "preco": 90.9,
-    "precoAnterior": null
-  },
-  {
-    "id": "shopee_58217739296",
-    "tipo": "Shopee · Pet",
-    "termo": "cama cachorro gato",
-    "titulo": "Cama para Cachorro e Gato Ambipet Sustentável Retangular Capa Removível Espuma Reciclada P",
-    "descricao": "Oferta selecionada na Shopee para cama cachorro gato.",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mswwlq0obax300",
-    "link": "https://s.shopee.com.br/5qAgZx4veb",
-    "cta": "Ver na Shopee",
-    "preco": 182.06,
-    "precoAnterior": null
-  },
-  {
-    "id": "shopee_23598657219",
-    "tipo": "Shopee · Pet",
-    "termo": "cama cachorro gato",
-    "titulo": "Manta Pet Ultra Soft 70x90 Leve Macia Estampada Conforto Para Cachorros E Gatos Para Cama ",
-    "descricao": "Oferta selecionada na Shopee para cama cachorro gato.",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb8hpz19vb0v52",
-    "link": "https://s.shopee.com.br/5LEPz26pfW",
-    "cta": "Ver na Shopee",
-    "preco": 19.9,
-    "precoAnterior": null
-  },
-  {
-    "id": "shopee_23099246374",
-    "tipo": "Shopee · Pet",
-    "termo": "cama cachorro gato",
-    "titulo": "Saquinho Cata Caca Biodegradável Pet Ninho Refil 30 x 22 cm | 45 a 225 Saquinhos",
-    "descricao": "Oferta selecionada na Shopee para cama cachorro gato.",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mukygql9h8ua61",
-    "link": "https://s.shopee.com.br/5VXqBL6CKZ",
-    "cta": "Ver na Shopee",
-    "preco": 16.9,
-    "precoAnterior": null
-  },
-  {
-    "id": "shopee_22198150612",
-    "tipo": "Shopee · Pet",
-    "termo": "cama cachorro gato",
-    "titulo": "Cama Pet Caminha para Cachorro ou Gato",
-    "descricao": "Oferta selecionada na Shopee para cama cachorro gato.",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4xsyke6akz6e9",
-    "link": "https://s.shopee.com.br/6L6xAs31dk",
-    "cta": "Ver na Shopee",
-    "preco": 58.98,
-    "precoAnterior": null
-  },
-  {
-    "id": "shopee_23797983702",
-    "tipo": "Shopee · Pet",
-    "termo": "cama cachorro gato",
-    "titulo": "CAMINHA  CAMA PET CAMA EUROPA CACHORRO E GATO",
-    "descricao": "Oferta selecionada na Shopee para cama cachorro gato.",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5hkm35nnf024c",
-    "link": "https://s.shopee.com.br/6VQNNB2OIn",
-    "cta": "Ver na Shopee",
-    "preco": 48.1,
     "precoAnterior": null
   },
   {
@@ -252,18 +180,6 @@
     "precoAnterior": null
   },
   {
-    "id": "shopee_23299372825",
-    "tipo": "Shopee · Pet",
-    "termo": "brinquedo pet",
-    "titulo": "Abacate De Brinquedo Para Gatos Com Catnip Erva De Gato Natural",
-    "descricao": "Oferta selecionada na Shopee para brinquedo pet.",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mm6mi1wddqf8e2",
-    "link": "https://s.shopee.com.br/2gDeo8d3EB",
-    "cta": "Ver na Shopee",
-    "preco": 10.99,
-    "precoAnterior": null
-  },
-  {
     "id": "shopee_58250412921",
     "tipo": "Shopee · Pet",
     "termo": "brinquedo pet",
@@ -273,6 +189,18 @@
     "link": "https://s.shopee.com.br/3qPcCHYbrQ",
     "cta": "Ver na Shopee",
     "preco": 33.25,
+    "precoAnterior": null
+  },
+  {
+    "id": "shopee_23299372825",
+    "tipo": "Shopee · Pet",
+    "termo": "brinquedo pet",
+    "titulo": "Abacate De Brinquedo Para Gatos Com Catnip Erva De Gato Natural",
+    "descricao": "Oferta selecionada na Shopee para brinquedo pet.",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mm6mi1wddqf8e2",
+    "link": "https://s.shopee.com.br/2gDeo8d3EB",
+    "cta": "Ver na Shopee",
+    "preco": 10.99,
     "precoAnterior": null
   },
   {
