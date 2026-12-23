@@ -56,7 +56,7 @@
     "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2aap2yqx1au24",
     "link": "https://s.shopee.com.br/4qI9O6mo1G",
     "cta": "Ver na Shopee",
-    "preco": 34.93,
+    "preco": 22.7,
     "precoAnterior": null
   },
   {
@@ -144,6 +144,78 @@
     "precoAnterior": null
   },
   {
+    "id": "shopee_58254380070",
+    "tipo": "Shopee · Pet",
+    "termo": "cama cachorro gato",
+    "titulo": "Cama Para Pet Em MDF Tipo Sofá Multiuso Para Gato Cachorro PERSONALIZADO",
+    "descricao": "Oferta selecionada na Shopee para cama cachorro gato.",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk44ucydds00df",
+    "link": "https://s.shopee.com.br/5frGNe5YzY",
+    "cta": "Ver na Shopee",
+    "preco": 90.9,
+    "precoAnterior": null
+  },
+  {
+    "id": "shopee_58217739296",
+    "tipo": "Shopee · Pet",
+    "termo": "cama cachorro gato",
+    "titulo": "Cama para Cachorro e Gato Ambipet Sustentável Retangular Capa Removível Espuma Reciclada P",
+    "descricao": "Oferta selecionada na Shopee para cama cachorro gato.",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mswwlq0obax300",
+    "link": "https://s.shopee.com.br/5qAgZx4veb",
+    "cta": "Ver na Shopee",
+    "preco": 182.06,
+    "precoAnterior": null
+  },
+  {
+    "id": "shopee_23598657219",
+    "tipo": "Shopee · Pet",
+    "termo": "cama cachorro gato",
+    "titulo": "Manta Pet Ultra Soft 70x90 Leve Macia Estampada Conforto Para Cachorros E Gatos Para Cama ",
+    "descricao": "Oferta selecionada na Shopee para cama cachorro gato.",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb8hpz19vb0v52",
+    "link": "https://s.shopee.com.br/5LEPz26pfW",
+    "cta": "Ver na Shopee",
+    "preco": 19.9,
+    "precoAnterior": null
+  },
+  {
+    "id": "shopee_23099246374",
+    "tipo": "Shopee · Pet",
+    "termo": "cama cachorro gato",
+    "titulo": "Saquinho Cata Caca Biodegradável Pet Ninho Refil 30 x 22 cm | 45 a 225 Saquinhos",
+    "descricao": "Oferta selecionada na Shopee para cama cachorro gato.",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mukygql9h8ua61",
+    "link": "https://s.shopee.com.br/5VXqBL6CKZ",
+    "cta": "Ver na Shopee",
+    "preco": 16.9,
+    "precoAnterior": null
+  },
+  {
+    "id": "shopee_22198150612",
+    "tipo": "Shopee · Pet",
+    "termo": "cama cachorro gato",
+    "titulo": "Cama Pet Caminha para Cachorro ou Gato",
+    "descricao": "Oferta selecionada na Shopee para cama cachorro gato.",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4xsyke6akz6e9",
+    "link": "https://s.shopee.com.br/6L6xAs31dk",
+    "cta": "Ver na Shopee",
+    "preco": 58.98,
+    "precoAnterior": null
+  },
+  {
+    "id": "shopee_23897992186",
+    "tipo": "Shopee · Pet",
+    "termo": "cama cachorro gato",
+    "titulo": "CAMA CAMINHA COLCHONETE CACHORRO E GATO Porte Grande tamanho P ao GG",
+    "descricao": "Oferta selecionada na Shopee para cama cachorro gato.",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m25lwyx2n6fa21",
+    "link": "https://s.shopee.com.br/4VfM9hjj6d",
+    "cta": "Ver na Shopee",
+    "preco": 24.98,
+    "precoAnterior": null
+  },
+  {
     "id": "shopee_58267743165",
     "tipo": "Shopee · Pet",
     "termo": "brinquedo pet",
@@ -180,18 +252,6 @@
     "precoAnterior": null
   },
   {
-    "id": "shopee_58250412921",
-    "tipo": "Shopee · Pet",
-    "termo": "brinquedo pet",
-    "titulo": "Kit 2 Bolas Maciça Lisa 75 mm Para Cães Cachorro Dura Resistente",
-    "descricao": "Oferta selecionada na Shopee para brinquedo pet.",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mpqvc3j9nvghe3",
-    "link": "https://s.shopee.com.br/3qPcCHYbrQ",
-    "cta": "Ver na Shopee",
-    "preco": 33.25,
-    "precoAnterior": null
-  },
-  {
     "id": "shopee_23299372825",
     "tipo": "Shopee · Pet",
     "termo": "brinquedo pet",
@@ -201,6 +261,18 @@
     "link": "https://s.shopee.com.br/2gDeo8d3EB",
     "cta": "Ver na Shopee",
     "preco": 10.99,
+    "precoAnterior": null
+  },
+  {
+    "id": "shopee_58250412921",
+    "tipo": "Shopee · Pet",
+    "termo": "brinquedo pet",
+    "titulo": "Kit 2 Bolas Maciça Lisa 75 mm Para Cães Cachorro Dura Resistente",
+    "descricao": "Oferta selecionada na Shopee para brinquedo pet.",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mpqvc3j9nvghe3",
+    "link": "https://s.shopee.com.br/3qPcCHYbrQ",
+    "cta": "Ver na Shopee",
+    "preco": 33.25,
     "precoAnterior": null
   },
   {
