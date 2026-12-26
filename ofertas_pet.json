@@ -120,18 +120,6 @@
     "precoAnterior": null
   },
   {
-    "id": "shopee_22693528248",
-    "tipo": "Shopee · Pet",
-    "termo": "comedouro automatico pet",
-    "titulo": "Comedouro e Bebedouro Automático para Pets Ideal para Cães e Gatos AlimentaçãoHidratação I",
-    "descricao": "Oferta selecionada na Shopee para comedouro automatico pet.",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2gqsknnx45id7",
-    "link": "https://s.shopee.com.br/AAJm60ZP44",
-    "cta": "Ver na Shopee",
-    "preco": 27.99,
-    "precoAnterior": null
-  },
-  {
     "id": "shopee_19497667966",
     "tipo": "Shopee · Pet",
     "termo": "comedouro automatico pet",
@@ -141,6 +129,18 @@
     "link": "https://s.shopee.com.br/A00Ltha2P3",
     "cta": "Ver na Shopee",
     "preco": 19.9,
+    "precoAnterior": null
+  },
+  {
+    "id": "shopee_22693528248",
+    "tipo": "Shopee · Pet",
+    "termo": "comedouro automatico pet",
+    "titulo": "Comedouro e Bebedouro Automático para Pets Ideal para Cães e Gatos AlimentaçãoHidratação I",
+    "descricao": "Oferta selecionada na Shopee para comedouro automatico pet.",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2gqsknnx45id7",
+    "link": "https://s.shopee.com.br/AAJm60ZP44",
+    "cta": "Ver na Shopee",
+    "preco": 27.99,
     "precoAnterior": null
   },
   {
@@ -204,15 +204,87 @@
     "precoAnterior": null
   },
   {
-    "id": "shopee_23897992186",
+    "id": "shopee_23797983702",
     "tipo": "Shopee · Pet",
     "termo": "cama cachorro gato",
-    "titulo": "CAMA CAMINHA COLCHONETE CACHORRO E GATO Porte Grande tamanho P ao GG",
+    "titulo": "CAMINHA  CAMA PET CAMA EUROPA CACHORRO E GATO",
     "descricao": "Oferta selecionada na Shopee para cama cachorro gato.",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m25lwyx2n6fa21",
-    "link": "https://s.shopee.com.br/9Kkf6TqFx7",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5hkm35nnf024c",
+    "link": "https://s.shopee.com.br/A00NTkrUlA",
     "cta": "Ver na Shopee",
-    "preco": 24.98,
+    "preco": 48.1,
+    "precoAnterior": null
+  },
+  {
+    "id": "shopee_58267743165",
+    "tipo": "Shopee · Pet",
+    "termo": "brinquedo pet",
+    "titulo": "Torre de Gato Ambipet Sustentável Pequena 62,2cm Brinquedo e Descanso para Gatos Recicláve",
+    "descricao": "Oferta selecionada na Shopee para brinquedo pet.",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mswwlq0ol4w747",
+    "link": "https://s.shopee.com.br/1gLCuwUlZJ",
+    "cta": "Ver na Shopee",
+    "preco": 321.9,
+    "precoAnterior": null
+  },
+  {
+    "id": "shopee_22998669250",
+    "tipo": "Shopee · Pet",
+    "termo": "brinquedo pet",
+    "titulo": "Roupa Fazendeiro Pet Jeans Xadrez Vermelho Pp A Gg",
+    "descricao": "Oferta selecionada na Shopee para brinquedo pet.",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra0z-mbcesml1lun6d7",
+    "link": "https://s.shopee.com.br/1W1midVOuI",
+    "cta": "Ver na Shopee",
+    "preco": 65.45,
+    "precoAnterior": null
+  },
+  {
+    "id": "shopee_22894247307",
+    "tipo": "Shopee · Pet",
+    "termo": "brinquedo pet",
+    "titulo": "Brinquedo Para Hamster Gangorra Roedores Gangorrinha Brinquedo Porquinho da India",
+    "descricao": "Oferta selecionada na Shopee para brinquedo pet.",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg80bkuodmo4e5",
+    "link": "https://s.shopee.com.br/1LiMWKW2FH",
+    "cta": "Ver na Shopee",
+    "preco": 14.41,
+    "precoAnterior": null
+  },
+  {
+    "id": "shopee_23299372825",
+    "tipo": "Shopee · Pet",
+    "termo": "brinquedo pet",
+    "titulo": "Abacate De Brinquedo Para Gatos Com Catnip Erva De Gato Natural",
+    "descricao": "Oferta selecionada na Shopee para brinquedo pet.",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mm6mi1wddqf8e2",
+    "link": "https://s.shopee.com.br/2LatiASEDV",
+    "cta": "Ver na Shopee",
+    "preco": 10.99,
+    "precoAnterior": null
+  },
+  {
+    "id": "shopee_21897640995",
+    "tipo": "Shopee · Pet",
+    "termo": "brinquedo pet",
+    "titulo": "Brinquedo Pet Vareta Gato Bola Bolinha Rato Ratinho Peixe Peixinho Pluma Durável Resistent",
+    "descricao": "Oferta selecionada na Shopee para brinquedo pet.",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81zui-mkl3kgv4vsw06b",
+    "link": "https://s.shopee.com.br/2VuJuTRasW",
+    "cta": "Ver na Shopee",
+    "preco": 12.96,
+    "precoAnterior": null
+  },
+  {
+    "id": "shopee_58250412921",
+    "tipo": "Shopee · Pet",
+    "termo": "brinquedo pet",
+    "titulo": "Kit 2 Bolas Maciça Lisa 75 mm Para Cães Cachorro Dura Resistente",
+    "descricao": "Oferta selecionada na Shopee para brinquedo pet.",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mpqvc3j9nvghe3",
+    "link": "https://s.shopee.com.br/2BHTVrSrYU",
+    "cta": "Ver na Shopee",
+    "preco": 33.25,
     "precoAnterior": null
   }
 ]
